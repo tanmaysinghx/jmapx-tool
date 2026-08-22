@@ -36,7 +36,7 @@
 
         <!-- Dependency Versions -->
         <asm.version>9.9.1</asm.version>
-        <picocli.version>4.7.6</picocli.version>
+        <picocli.version>4.7.7</picocli.version>
         <jackson.version>2.18.2</jackson.version>
         <junit.version>5.11.4</junit.version>
         <assertj.version>3.27.3</assertj.version>
