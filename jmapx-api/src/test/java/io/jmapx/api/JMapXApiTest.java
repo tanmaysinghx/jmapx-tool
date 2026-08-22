@@ -37,7 +37,7 @@ class JMapXApiTest {
         assertThat(classInfo.className()).isEqualTo("com.example.CustomerService");
         assertThat(classInfo.packageName()).isEqualTo("com.example");
         assertThat(classInfo.superClass()).contains("java.lang.Object");
-        assertThat(classInfo.interfaces()).containsExact("com.example.CustomerInterface");
+        assertThat(classInfo.interfaces()).containsExactly("com.example.CustomerInterface");
     }
 
     @Test
