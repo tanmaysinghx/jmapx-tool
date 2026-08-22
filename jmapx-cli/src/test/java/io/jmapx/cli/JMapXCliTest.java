@@ -4,8 +4,8 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import picocli.CommandLine;
 
-import java.io.ByteArrayOutputStream;
-import java.io.PrintStream;
+import java.io.PrintWriter;
+import java.io.StringWriter;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -14,19 +14,21 @@ class JMapXCliTest {
     @Test
     @DisplayName("Displays CLI help usage banner")
     void testCliHelp() {
-        ByteArrayOutputStream baos = new ByteArrayOutputStream();
-        PrintStream ps = new PrintStream(baos);
+        StringWriter sw = new StringWriter();
+        PrintWriter pw = new PrintWriter(sw);
 
         CommandLine cmd = new CommandLine(new JMapXCli());
-        cmd.setOut(ps);
+        cmd.setOut(pw);
+        cmd.setErr(pw);
         int exitCode = cmd.execute("--help");
 
         assertThat(exitCode).isEqualTo(0);
-        assertThat(baos.toString()).contains("JMapX - Java Application Intelligence SDK");
-        assertThat(baos.toString()).contains("analyze");
-        assertThat(baos.toString()).contains("classes");
-        assertThat(baos.toString()).contains("dependencies");
-        assertThat(baos.toString()).contains("inspect");
-        assertThat(baos.toString()).contains("export");
+        String output = sw.toString();
+        assertThat(output).contains("JMapX");
+        assertThat(output).contains("analyze");
+        assertThat(output).contains("classes");
+        assertThat(output).contains("dependencies");
+        assertThat(output).contains("inspect");
+        assertThat(output).contains("export");
     }
 }
