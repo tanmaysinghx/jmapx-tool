@@ -25,6 +25,11 @@
             <artifactId>jmapx-core</artifactId>
         </dependency>
         <dependency>
+            <groupId>io.jmapx</groupId>
+            <artifactId>jmapx-server</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
             <groupId>info.picocli</groupId>
             <artifactId>picocli</artifactId>
         </dependency>

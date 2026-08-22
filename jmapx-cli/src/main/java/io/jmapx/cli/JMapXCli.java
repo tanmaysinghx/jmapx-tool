@@ -5,6 +5,7 @@ import io.jmapx.cli.command.ClassesCommand;
 import io.jmapx.cli.command.DependenciesCommand;
 import io.jmapx.cli.command.ExportCommand;
 import io.jmapx.cli.command.InspectCommand;
+import io.jmapx.cli.command.ServeCommand;
 import picocli.CommandLine;
 import picocli.CommandLine.Command;
 
@@ -18,7 +19,8 @@ import picocli.CommandLine.Command;
                 ClassesCommand.class,
                 DependenciesCommand.class,
                 InspectCommand.class,
-                ExportCommand.class
+                ExportCommand.class,
+                ServeCommand.class
         }
 )
 public class JMapXCli implements Runnable {

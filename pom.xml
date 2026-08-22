@@ -25,6 +25,7 @@
         <module>jmapx-api</module>
         <module>jmapx-bytecode</module>
         <module>jmapx-core</module>
+        <module>jmapx-server</module>
         <module>jmapx-cli</module>
     </modules>
 
